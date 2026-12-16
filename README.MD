@@ -1,4 +1,4 @@
 
-This project contains the nodesapi: [README.md](py_api/README.md)
+This project contains the decorator based DSL for wbgeo: [README.md](py_api/README.md)
 
-See [https://wbgeo.github.io/](https://wbgeo.github.io/) for more information.
+See [https://wbgeo.github.io/developers/](https://wbgeo.github.io/developers/) for more information.
